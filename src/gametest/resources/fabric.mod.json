@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "furnacefuelfix-test",
+  "version": "1.0.0",
+  "name": "MrFuelFix Gametest",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "com.mr712.furnacefuelfix.test.FuelFixGameTest"
+    ]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "fabric-client-gametest-api-v1": "*",
+    "furnacefuelfix": "*"
+  }
+}
